@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paya Property Care</title>
-<meta name="claude:search" content="Website for Paya Property Care, a new property maintenance, handyman and small renovation company in Parksville, BC. Visitors browse services grouped into maintenance, handyman jobs and small renovations, see the Nanaimo and Oceanside service area and how booking works, then request a free quote. Illustrated hero of a tidy home with a ladder and toolbox, fir trees, mountains and the sea, in deep forest green with a warm yellow accent. A contractor landing page.">
+<meta name="claude:search" content="Website for Paya Property Care, a new property maintenance, handyman and small renovation company in Parksville, BC. Visitors browse services grouped into maintenance, handyman jobs and small renovations, see the Nanaimo and Oceanside service area and how booking works, then request a free quote. Photo hero of a tidy cedar-sided home under tall fir trees, with photos of gutter work, handyman repairs and a renovated bathroom, in deep forest green with a warm yellow accent. A contractor landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
@@ -49,14 +49,18 @@ nav{display:flex;align-items:center;gap:20px;max-width:1240px;margin:0 auto;padd
 @media(max-width:820px){.links a:not(.btn){display:none}}
 
 /* hero */
-.hero{background:var(--deep);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:end}
-.hero .copy{padding-bottom:clamp(32px,5vw,80px)}
-.hero p{font-size:18px;color:#d5e4d8}
+.hero{color:#fff;position:relative;display:grid;align-items:center;min-height:min(78vh,720px);background:var(--deep) url(images/hero.jpg) 70% center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,38,26,.94) 0%,rgba(18,38,26,.78) 38%,rgba(18,38,26,.15) 72%,rgba(18,38,26,0) 100%)}
+.hero .wrap{position:relative;width:100%}
+.hero .copy{max-width:560px}
+.hero p{font-size:18px;color:#e3eee5}
 .tag{display:inline-block;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:18px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.hero svg{width:100%;height:auto;border-radius:24px 24px 0 0}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:0}}
+@media(max-width:820px){.hero{align-items:end;min-height:640px;background-position:62% center}.hero::before{background:linear-gradient(180deg,rgba(18,38,26,.05) 0%,rgba(18,38,26,.55) 38%,rgba(18,38,26,.95) 70%)}}
+.ghead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.ghead img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:20px}
+.group:nth-child(even) .ghead img{order:-1}
+@media(max-width:720px){.ghead{grid-template-columns:minmax(0,1fr)}.group:nth-child(even) .ghead img{order:0}}
 
 /* services */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin-top:32px}
@@ -141,7 +145,7 @@ footer a{text-decoration:none}
 </header>
 
 <main id="top">
-<section class="band hero">
+<section class="band hero" aria-label="A tidy cedar-sided home with a neat lawn and tall fir trees">
   <div class="wrap">
     <div class="copy">
       <span class="tag">New in Parksville, BC</span>
@@ -152,82 +156,6 @@ footer a{text-decoration:none}
         <a class="btn ghost" href="#services">See our services</a>
       </div>
     </div>
-
-    <svg viewBox="0 0 720 520" role="img" aria-label="Illustration of a tidy home with a ladder, toolbox and hammer, fir trees, Mount Arrowsmith and the ocean behind">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc9e0"/><stop offset="1" stop-color="#f6e3b8"/></linearGradient>
-        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e9fbd"/><stop offset="1" stop-color="#3b7c9c"/></linearGradient>
-        <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fae55"/><stop offset="1" stop-color="#4c8f3d"/></linearGradient>
-      </defs>
-      <rect width="720" height="520" fill="url(#sky)"/>
-      <circle cx="560" cy="110" r="44" fill="#fff3cc"/>
-      <!-- mountains -->
-      <path d="M0 250 120 170 190 205 300 110 360 150 420 120 520 200 600 160 720 230V300H0z" fill="#a9c3d3"/>
-      <path d="M300 110 330 140 316 138 300 126 287 140 272 136z" fill="#fff"/>
-      <path d="M420 120 445 142 428 140 412 132z" fill="#fff"/>
-      <!-- sea -->
-      <rect y="262" width="720" height="40" fill="url(#sea)"/>
-      <path d="M40 278h60M180 286h40M500 276h70M620 290h50" stroke="#cfe6f0" stroke-width="3" stroke-linecap="round"/>
-      <!-- far trees -->
-      <g fill="#4f7f68">
-        <path d="M0 310 18 250 36 310z"/><path d="M30 310 52 236 74 310z"/><path d="M630 310 655 240 680 310z"/><path d="M670 310 692 250 714 310z"/><path d="M700 310 716 262 732 310z"/>
-      </g>
-      <rect y="300" width="720" height="220" fill="url(#lawn)"/>
-      <!-- lawn stripes -->
-      <g fill="#7cba60" opacity=".55">
-        <path d="M120 520 250 360h40L190 520z"/><path d="M290 520 330 360h40l-10 160z"/><path d="M460 520 410 360h40l90 160z"/><path d="M630 520 490 360h40l170 160z"/>
-      </g>
-      <!-- big firs -->
-      <g>
-        <path d="M70 380c-4-40 4-110 24-170 20 60 30 130 26 170z" fill="#2a5a3a"/>
-        <path d="M94 210c20 60 30 130 26 170H96z" fill="#1f4a2e"/>
-        <rect x="90" y="378" width="10" height="26" fill="#6b4a2f"/>
-        <path d="M600 400c-6-56 6-150 34-230 28 80 40 174 34 230z" fill="#2a5a3a"/>
-        <path d="M634 170c28 80 40 174 34 230h-34z" fill="#1f4a2e"/>
-        <rect x="628" y="398" width="12" height="30" fill="#6b4a2f"/>
-        <ellipse cx="640" cy="430" rx="46" ry="8" fill="#3d7a33" opacity=".7"/>
-      </g>
-      <!-- house -->
-      <ellipse cx="350" cy="402" rx="190" ry="16" fill="#3d7a33" opacity=".7"/>
-      <rect x="190" y="250" width="320" height="150" fill="#f4efe6"/>
-      <rect x="420" y="250" width="90" height="150" fill="#e1d8c8"/>
-      <path d="M170 258 290 170h150l90 88z" fill="#33424a"/>
-      <path d="M440 170l90 88h-18l-84-80z" fill="#23303a"/>
-      <rect x="380" y="150" width="26" height="40" fill="#8a5a44"/>
-      <rect x="226" y="290" width="60" height="50" rx="3" fill="#bfe0ef" stroke="#33424a" stroke-width="5"/>
-      <path d="M256 290v50M226 315h60" stroke="#33424a" stroke-width="3"/>
-      <rect x="318" y="300" width="56" height="100" rx="3" fill="#1d3b2a"/>
-      <circle cx="362" cy="352" r="4" fill="#f4b73a"/>
-      <rect x="436" y="290" width="56" height="50" rx="3" fill="#bfe0ef" stroke="#33424a" stroke-width="5"/>
-      <path d="M464 290v50M436 315h56" stroke="#33424a" stroke-width="3"/>
-      <!-- gutter -->
-      <path d="M174 258h358" stroke="#9aa6ac" stroke-width="5"/>
-      <!-- shrubs -->
-      <g fill="#3f7d4e"><circle cx="210" cy="392" r="20"/><circle cx="240" cy="396" r="16"/><circle cx="470" cy="392" r="20"/><circle cx="500" cy="396" r="15"/></g>
-      <g fill="#5e9e57"><circle cx="204" cy="386" r="9"/><circle cx="464" cy="386" r="9"/></g>
-      <g fill="#f4b73a"><circle cx="232" cy="384" r="3"/><circle cx="248" cy="392" r="3"/><circle cx="488" cy="386" r="3"/></g>
-      <!-- path -->
-      <path d="M326 400h40l40 120H286z" fill="#d9cdb5"/>
-      <path d="M332 420h34M322 450h52M312 482h72" stroke="#c4b697" stroke-width="3"/>
-      <!-- ladder -->
-      <g stroke="#c98a3a" stroke-width="6" stroke-linecap="round">
-        <path d="M498 400 534 236M526 400 560 244"/>
-        <path d="M503 378h26M508 350h26M514 322h26M520 294h26M526 266h26" stroke-width="5"/>
-      </g>
-      <!-- toolbox -->
-      <g transform="translate(560 430)">
-        <ellipse cx="40" cy="40" rx="50" ry="7" fill="#2f6a2a" opacity=".6"/>
-        <path d="M24 6V-4h32V6" stroke="#222" stroke-width="5" fill="none"/>
-        <rect x="0" y="6" width="80" height="34" rx="5" fill="#c8371e"/>
-        <rect x="0" y="6" width="80" height="10" rx="4" fill="#e0573c"/>
-        <rect x="34" y="18" width="12" height="7" rx="2" fill="#f4b73a"/>
-      </g>
-      <!-- hammer -->
-      <g transform="translate(430 470) rotate(-20)">
-        <rect x="0" y="0" width="58" height="7" rx="3" fill="#c98a3a"/>
-        <rect x="52" y="-8" width="12" height="23" rx="2" fill="#4a555c"/>
-      </g>
-    </svg>
   </div>
 </section>
 
@@ -345,25 +273,25 @@ floor:'<path d="M4 34h40v8H4z" fill="#3f7d4e"/><path d="M4 34l12-16h16l12 16" fi
 kitchen:'<rect x="4" y="18" width="40" height="24" rx="2" fill="#3f7d4e"/><path d="M24 18v24M4 28h40" stroke="#fff" stroke-width="2"/><circle cx="20" cy="23" r="1.6" fill="#f4b73a"/><circle cx="28" cy="23" r="1.6" fill="#f4b73a"/><path d="M14 18V8h8" stroke="#5e9fbd" stroke-width="3" fill="none"/>'
 };
 const groups=[
-['Property maintenance','Keep the outside of your home in good shape, with one-time visits or a regular schedule.',[
+['Property maintenance','images/gutter.jpg','Gutters being cleaned on a cedar-sided home','Keep the outside of your home in good shape, with one-time visits or a regular schedule.',[
  ['gutter','Gutter cleaning','Gutters and downspouts cleared of fir needles and moss, with small repairs done on the spot.'],
  ['wash','Pressure washing','Driveways, patios, decks, walkways and siding washed clean of moss, algae and grime.'],
  ['yard','Yard upkeep and cleanups','Spring and fall cleanups, pruning and debris removal to keep the property tidy.'],
  ['check','Seasonal home checks','Walk-arounds for roof, siding, caulking and drainage, plus visits while you are away.']]],
-['Handyman jobs','The repairs and odd jobs on your list, done properly in a single visit where we can.',[
+['Handyman jobs','images/handy.jpg','A door hinge being installed with a cordless drill','The repairs and odd jobs on your list, done properly in a single visit where we can.',[
  ['wrench','Repairs and fixes','Leaky taps, sticking doors, loose railings, broken hardware and the rest of the fix-it list.'],
  ['door','Doors, trim and hardware','Hanging and adjusting doors, replacing trim and baseboards, and installing locks and handles.'],
  ['drywall','Drywall patching','Holes, cracks and dents repaired, sanded and painted to match.'],
  ['shelf','Assembly and installs','Furniture assembly, shelving, TV mounts, blinds, fixtures and safety rails put up securely.'],
  ['fence','Fence and gate repairs','Rotten boards and posts replaced, sagging gates rehung and latches fixed.']]],
-['Small renovations','Practical upgrades that make a real difference, with a clear quote before we start.',[
+['Small renovations','images/bath.jpg','A freshly renovated bathroom with a white vanity','Practical upgrades that make a real difference, with a clear quote before we start.',[
  ['paint','Interior and exterior painting','Rooms, trim, doors, fences and decks prepped and painted or stained.'],
  ['tile','Bathroom updates','New vanities, fixtures, tile backsplashes, caulking and accessories.'],
  ['kitchen','Kitchen refreshes','Backsplashes, cabinet hardware, new fixtures and small layout fixes.'],
  ['floor','Flooring','Laminate and vinyl plank flooring installed, with new baseboards to finish.'],
  ['deck','Decks and outdoor projects','Deck board replacement, railings, steps, small decks and garden structures.']]]
 ];
-document.getElementById('svc').innerHTML=groups.map(([g,gd,items])=>`<div class="group"><h3 class="gh">${g}</h3><p class="lede">${gd}</p><div class="grid">${items.map(([i,t,d])=>`<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('')}</div></div>`).join('');
+document.getElementById('svc').innerHTML=groups.map(([g,img,alt,gd,items])=>`<div class="group"><div class="ghead"><div><h3 class="gh">${g}</h3><p class="lede">${gd}</p></div><img src="${img}" alt="${alt}" loading="lazy" width="1100" height="830"></div><div class="grid">${items.map(([i,t,d])=>`<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('')}</div></div>`).join('');
 
 const M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const seasons=[
