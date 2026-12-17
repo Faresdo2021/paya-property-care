@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paya Property Care</title>
-<meta name="claude:search" content="Website for Paya Property Care, a new property maintenance, handyman and small renovation company in Parksville, BC. Visitors browse services grouped into maintenance, handyman jobs and small renovations, see the Oceanside service area and how booking works, then request a free quote. Illustrated hero of a tidy home with a ladder and toolbox, fir trees, mountains and the sea, in deep forest green with a warm yellow accent. A contractor landing page.">
+<meta name="claude:search" content="Website for Paya Property Care, a new property maintenance, handyman and small renovation company in Parksville, BC. Visitors browse services grouped into maintenance, handyman jobs and small renovations, see the Nanaimo and Oceanside service area and how booking works, then request a free quote. Illustrated hero of a tidy home with a ladder and toolbox, fir trees, mountains and the sea, in deep forest green with a warm yellow accent. A contractor landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
@@ -146,7 +146,7 @@ footer a{text-decoration:none}
     <div class="copy">
       <span class="tag">New in Parksville, BC</span>
       <h1>Maintenance, repairs and small renovations</h1>
-      <p>Paya Property Care is a locally owned Parksville company that keeps homes across the Oceanside area in good repair: regular property maintenance, the handyman jobs on your list, and small renovation projects.</p>
+      <p>Paya Property Care is a locally owned Parksville company that keeps homes across Nanaimo and the Oceanside area in good repair: regular property maintenance, the handyman jobs on your list, and small renovation projects.</p>
       <div class="cta">
         <a class="btn sun" href="#quote">Get a free quote</a>
         <a class="btn ghost" href="#services">See our services</a>
@@ -256,7 +256,7 @@ footer a{text-decoration:none}
 <section class="band" id="area" style="padding-top:0">
   <div class="wrap split">
     <div>
-      <h2>Serving Parksville and the Oceanside area</h2>
+      <h2>Serving Parksville, Nanaimo and the Oceanside area</h2>
       <p class="lede">We are based in Parksville and work across the surrounding communities. Not sure if you are in range? Ask, and we will tell you straight away.</p>
       <ul class="towns" id="towns"></ul>
     </div>
@@ -321,7 +321,7 @@ footer a{text-decoration:none}
       <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#f4b73a"/><path d="M20 8 9 18v13h8v-8h6v8h8V18z" fill="#1d3b2a"/><path d="M20 23c0-4 3-7 7-7-1 4-3 7-7 7z" fill="#3f7d4e"/></svg>
       <span style="color:#fff">Paya Property Care</span>
     </a>
-    <span>Parksville, BC · Serving the Oceanside area</span>
+    <span>Parksville, BC · Serving Nanaimo and the Oceanside area</span>
     <span>© <span id="yr"></span> Paya Property Care</span>
   </div>
 </footer>
@@ -386,7 +386,7 @@ const steps=[
 ];
 document.getElementById('steps').innerHTML=steps.map(([t,d],i)=>`<div class="step"><span class="n">${i+1}</span><h3>${t}</h3><p>${d}</p></div>`).join('');
 
-const towns=['Parksville','Qualicum Beach','French Creek','Nanoose Bay','Errington','Coombs','Hilliers','Qualicum Bay'];
+const towns=['Parksville','Nanaimo','Qualicum Beach','French Creek','Nanoose Bay','Errington','Coombs','Hilliers','Qualicum Bay'];
 document.getElementById('towns').innerHTML=towns.map((t,i)=>`<li class="${i?'':'home'}">${t}</li>`).join('');
 document.getElementById('town').innerHTML=towns.concat('Somewhere else').map(t=>`<option>${t}</option>`).join('');
 
